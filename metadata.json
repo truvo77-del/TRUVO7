@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Truvo - AI Financial Freedom",
+  "description": "Truvo is an AI-powered financial coach that helps you escape debt, build assets, and achieve financial independence. Manage money, track investments, create budgets, and get personalized advice to live a happy, stable, and stress-free life. Your AI partner to financial freedom is here.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
